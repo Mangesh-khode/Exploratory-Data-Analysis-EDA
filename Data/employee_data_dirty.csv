@@ -1,0 +1,13 @@
+Employee_ID,Name,Age,Department,City,Salary,Joining_Date,Email
+101,Rahul,25.0,IT,Indore,45000.0,2023-01-10,rahul@gmail.com
+102, Priya,28.0,it,Bhopal,52000.0,2023-02-15,priya@gmail.com
+103,AMIT,,HR,Indore,48000.0,2023-03-20,amit@gmail.com
+104,Sneha ,24.0,Finance,Pune,,2023-04-10,sneha@gmail.com
+105,Rohit,150.0,IT,Mumbai,500000.0,2023-05-15,
+106,Neha,27.0,HR ,Indore,47000.0,2023-06-20,neha@gmail.com
+107,Vikas,30.0,IT,Bhopal,55000.0,2023-07-10,vikas@gmail.com
+107,Vikas,30.0,IT,Bhopal,55000.0,2023-07-10,vikas@gmail.com
+108,Anjali,,finance,Pune,49000.0,2023-08-15,anjali@gmail.com
+109,Karan,26.0,Finance,Indore,51000.0,invalid_date,karan@gmail
+110,Pooja,29.0,hr,Mumbai,53000.0,2023-09-10,pooja@gmail.com
+111,Arjun,22.0,IT,Indore,42000.0,2023-10-05,arjun@gmail.com
